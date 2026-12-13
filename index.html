@@ -48,14 +48,20 @@
     margin: 0 0 18px 0;
     line-height: 1.6;
   }
+  .matrix-note {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin: 16px 0 10px 0;
+    line-height: 1.6;
+  }
   .btn {
     display: block;
     width: 100%;
-    padding: 12px 16px;
+    padding: 13px 16px;
     border-radius: 12px;
     text-decoration: none;
     font-weight: bold;
-    font-size: 14px;
+    font-size: 15px;
     color: #ffffff;
     transition: opacity 0.2s ease, transform 0.15s ease;
     text-align: center;
@@ -69,24 +75,14 @@
   .btn-channel {
     background: #059669;
   }
-  .btn-singbox {
-    background: #2563eb;
-  }
-  .alt-clients {
-    display: flex;
-    gap: 8px;
-    margin-top: 8px;
-    direction: ltr;
-  }
-  .btn-karing {
+  .btn-matrix-room {
     background: #7c3aed;
-    font-size: 12px;
-    padding: 10px 10px;
+    font-size: 14px;
   }
-  .btn-hiddify {
-    background: #0d9488;
-    font-size: 12px;
-    padding: 10px 10px;
+  .btn-matrix {
+    background: #2563eb;
+    direction: ltr;
+    unicode-bidi: isolate;
   }
   h2 {
     margin: 0 0 18px 0;
@@ -95,27 +91,43 @@
     letter-spacing: 0.5px;
   }
   .profile-item {
+    position: relative;
     background: #0f172a;
     border: 1px solid rgba(255, 255, 255, 0.06);
     border-radius: 14px;
-    padding: 14px;
+    padding: 12px;
     margin-bottom: 12px;
   }
   .profile-item:last-child {
     margin-bottom: 0;
   }
-  .name {
-    direction: ltr;
-    unicode-bidi: isolate;
-    font-size: 16px;
-    font-weight: bold;
-    margin-bottom: 12px;
-    color: #e2e8f0;
+  .new-seal-badge {
+    position: absolute;
+    top: -10px;
+    left: -7px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 2;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.45));
   }
-  .name .num {
-    font-size: 0.94em;
-    font-weight: 700;
-    vertical-align: middle;
+  .new-seal-badge svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .new-seal-text {
+    position: absolute;
+    font-size: 8.5px;
+    font-weight: 900;
+    letter-spacing: 0.3px;
+    color: #ffffff;
+    transform: rotate(-14deg);
+    line-height: 1;
+    user-select: none;
   }
 </style>
 </head>
@@ -129,145 +141,80 @@
     <a class="btn btn-channel" href="https://t.me/singboxxx" target="_blank" rel="noopener noreferrer">
       عضویت در کانال تلگرام
     </a>
+
+    <p class="matrix-note">🛡 دسترسی به بکاپ‌ها و کانفیگ انواع کلاینت‌ها در ماتریکس:</p>
+    <a class="btn btn-matrix-room" href="https://matrix.to/#/#vpn-hub:matrix.org" target="_blank" rel="noopener noreferrer">
+      ورود به فضای ماتریکس (Element)
+    </a>
   </div>
 
   <div class="card">
     <h2>SING-BOX-IRAN</h2>
 
     <div class="profile-item">
-      <div class="name"><span class="num">0001</span> ➜ @sɪɴɢʙᴏxxx</div>
-      <a id="sb-1" class="btn btn-singbox">OPEN IN SING-BOX</a>
-      <div class="alt-clients">
-        <a id="kr-1" class="btn btn-karing">KARING</a>
-        <a id="hd-1" class="btn btn-hiddify">HIDDIFY</a>
+      <div class="new-seal-badge" aria-label="NEW">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="redSeal38" x1="20%" y1="10%" x2="85%" y2="90%">
+              <stop offset="0%" stop-color="#ff3b30"/>
+              <stop offset="55%" stop-color="#e11d1d"/>
+              <stop offset="100%" stop-color="#a80d0d"/>
+            </linearGradient>
+          </defs>
+          <path fill="url(#redSeal38)" d="M50,4 C54,4 56,10 60,11 C64,12 69,8 73,10 C76,12 75,18 78,21 C81,24 88,23 90,26 C92,30 88,35 89,39 C90,43 96,45 96,50 C96,54 90,56 89,60 C88,64 92,69 90,73 C88,76 81,75 78,78 C75,81 76,88 73,90 C69,92 64,88 60,89 C56,90 54,96 50,96 C45,96 43,90 39,89 C35,88 30,92 26,90 C23,88 24,81 21,78 C18,75 12,76 10,73 C8,69 12,64 11,60 C10,56 4,54 4,50 C4,45 10,43 11,39 C12,35 8,30 10,26 C12,23 18,24 21,21 C24,18 23,12 26,10 C30,8 35,12 39,11 C43,10 45,4 50,4 Z"/>
+        </svg>
+        <span class="new-seal-text">NEW</span>
       </div>
+      <a class="btn btn-matrix" href="https://matrix.to/#/!bNAsRv4cyewHhEzQRe4prdnYzhMsMRiH740e22n_CRA/$nJ-NMDUqP0DsBi57EdTBoOmluL9Pvqaj7tSgPfTnz0E" target="_blank" rel="noopener noreferrer">ᴄғɢ³⁸⚡@sɪɴɢʙᴏxxx</a>
     </div>
 
     <div class="profile-item">
-      <div class="name"><span class="num">0002</span> ➜ @sɪɴɢʙᴏxxx</div>
-      <a id="sb-2" class="btn btn-singbox">OPEN IN SING-BOX</a>
-      <div class="alt-clients">
-        <a id="kr-2" class="btn btn-karing">KARING</a>
-        <a id="hd-2" class="btn btn-hiddify">HIDDIFY</a>
+      <div class="new-seal-badge" aria-label="NEW">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="redSeal37" x1="20%" y1="10%" x2="85%" y2="90%">
+              <stop offset="0%" stop-color="#ff3b30"/>
+              <stop offset="55%" stop-color="#e11d1d"/>
+              <stop offset="100%" stop-color="#a80d0d"/>
+            </linearGradient>
+          </defs>
+          <path fill="url(#redSeal37)" d="M50,4 C54,4 56,10 60,11 C64,12 69,8 73,10 C76,12 75,18 78,21 C81,24 88,23 90,26 C92,30 88,35 89,39 C90,43 96,45 96,50 C96,54 90,56 89,60 C88,64 92,69 90,73 C88,76 81,75 78,78 C75,81 76,88 73,90 C69,92 64,88 60,89 C56,90 54,96 50,96 C45,96 43,90 39,89 C35,88 30,92 26,90 C23,88 24,81 21,78 C18,75 12,76 10,73 C8,69 12,64 11,60 C10,56 4,54 4,50 C4,45 10,43 11,39 C12,35 8,30 10,26 C12,23 18,24 21,21 C24,18 23,12 26,10 C30,8 35,12 39,11 C43,10 45,4 50,4 Z"/>
+        </svg>
+        <span class="new-seal-text">NEW</span>
       </div>
+      <a class="btn btn-matrix" href="https://matrix.to/#/!bNAsRv4cyewHhEzQRe4prdnYzhMsMRiH740e22n_CRA/$dRXplZ_hOP5sCrVCEF3SPQYpyY-xYWrqAAF7-5dIFaM" target="_blank" rel="noopener noreferrer">ᴄғɢ³⁷⚡@sɪɴɢʙᴏxxx</a>
     </div>
 
     <div class="profile-item">
-      <div class="name"><span class="num">0003</span> ➜ @sɪɴɢʙᴏxxx</div>
-      <a id="sb-3" class="btn btn-singbox">OPEN IN SING-BOX</a>
-      <div class="alt-clients">
-        <a id="kr-3" class="btn btn-karing">KARING</a>
-        <a id="hd-3" class="btn btn-hiddify">HIDDIFY</a>
+      <div class="new-seal-badge" aria-label="NEW">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="redSeal36" x1="20%" y1="10%" x2="85%" y2="90%">
+              <stop offset="0%" stop-color="#ff3b30"/>
+              <stop offset="55%" stop-color="#e11d1d"/>
+              <stop offset="100%" stop-color="#a80d0d"/>
+            </linearGradient>
+          </defs>
+          <path fill="url(#redSeal36)" d="M50,4 C54,4 56,10 60,11 C64,12 69,8 73,10 C76,12 75,18 78,21 C81,24 88,23 90,26 C92,30 88,35 89,39 C90,43 96,45 96,50 C96,54 90,56 89,60 C88,64 92,69 90,73 C88,76 81,75 78,78 C75,81 76,88 73,90 C69,92 64,88 60,89 C56,90 54,96 50,96 C45,96 43,90 39,89 C35,88 30,92 26,90 C23,88 24,81 21,78 C18,75 12,76 10,73 C8,69 12,64 11,60 C10,56 4,54 4,50 C4,45 10,43 11,39 C12,35 8,30 10,26 C12,23 18,24 21,21 C24,18 23,12 26,10 C30,8 35,12 39,11 C43,10 45,4 50,4 Z"/>
+        </svg>
+        <span class="new-seal-text">NEW</span>
       </div>
+      <a class="btn btn-matrix" href="https://matrix.to/#/!bNAsRv4cyewHhEzQRe4prdnYzhMsMRiH740e22n_CRA/$ozsz2dqKWv9YppRR7XvM8_qrrV_JtcIMK4ZOILp_YX8" target="_blank" rel="noopener noreferrer">ᴄғɢ³⁶⚡@sɪɴɢʙᴏxxx</a>
     </div>
 
     <div class="profile-item">
-      <div class="name"><span class="num">0004</span> ➜ @sɪɴɢʙᴏxxx</div>
-      <a id="sb-4" class="btn btn-singbox">OPEN IN SING-BOX</a>
-      <div class="alt-clients">
-        <a id="kr-4" class="btn btn-karing">KARING</a>
-        <a id="hd-4" class="btn btn-hiddify">HIDDIFY</a>
-      </div>
+      <a class="btn btn-matrix" href="https://matrix.to/#/!bNAsRv4cyewHhEzQRe4prdnYzhMsMRiH740e22n_CRA/$OS3fVQ2-DnX9t4Xbn_zGXUSx1O1VQ4u86negiRUrhkc" target="_blank" rel="noopener noreferrer">ᴄғɢ³⁵⚡@sɪɴɢʙᴏxxx</a>
     </div>
 
     <div class="profile-item">
-      <div class="name"><span class="num">0005</span> ➜ @sɪɴɢʙᴏxxx</div>
-      <a id="sb-5" class="btn btn-singbox">OPEN IN SING-BOX</a>
-      <div class="alt-clients">
-        <a id="kr-5" class="btn btn-karing">KARING</a>
-        <a id="hd-5" class="btn btn-hiddify">HIDDIFY</a>
-      </div>
+      <a class="btn btn-matrix" href="https://matrix.to/#/!bNAsRv4cyewHhEzQRe4prdnYzhMsMRiH740e22n_CRA/$9DiMmlZaoQzu8c-xrvK5jrEVnyBKpkKLdNuxxPoBSW0" target="_blank" rel="noopener noreferrer">ᴄғɢ³⁴⚡@sɪɴɢʙᴏxxx</a>
     </div>
 
     <div class="profile-item">
-      <div class="name"><span class="num">0006</span> ➜ @sɪɴɢʙᴏxxx</div>
-      <a id="sb-6" class="btn btn-singbox">OPEN IN SING-BOX</a>
-      <div class="alt-clients">
-        <a id="kr-6" class="btn btn-karing">KARING</a>
-        <a id="hd-6" class="btn btn-hiddify">HIDDIFY</a>
-      </div>
+      <a class="btn btn-matrix" href="https://matrix.to/#/!bNAsRv4cyewHhEzQRe4prdnYzhMsMRiH740e22n_CRA/$kfp1dyDPnZjlJW5iepfJmAJHgxFZQRm-_Negts-rulk" target="_blank" rel="noopener noreferrer">ᴄғɢ³³⚡@sɪɴɢʙᴏxxx</a>
     </div>
   </div>
 
 </div>
-
-<script>
-const LRM = "\u200E";
-
-function forceLtrName(label) {
-  return LRM + label + LRM;
-}
-
-const profiles = [
-  {
-    sbId: "sb-1",
-    krId: "kr-1",
-    hdId: "hd-1",
-    url: "https://gist.githubusercontent.com/singboxxx/1ea123f9faf7c09f1b6e5f06bb17ce4f/raw/4e1a52a5b93dedf9413bc80cd85e14b5f61bf3f4/0001.json",
-    name: forceLtrName("𝟶𝟶𝟶𝟷 ➔ @sɪɴɢʙᴏxxx"),
-    hiddifyName: "0001///@SINGBOXXX"
-  },
-  {
-    sbId: "sb-2",
-    krId: "kr-2",
-    hdId: "hd-2",
-    url: "https://gist.githubusercontent.com/singboxxx/64d06fb33d0ebeab883f68bb54ec1875/raw/1ec7a719532c3bbdb18f20a3eafda684ff2daeaf/0002.json",
-    name: forceLtrName("𝟶𝟶𝟶𝟸 ➔ @sɪɴɢʙᴏxxx"),
-    hiddifyName: "0002///@SINGBOXXX"
-  },
-  {
-    sbId: "sb-3",
-    krId: "kr-3",
-    hdId: "hd-3",
-    url: "https://gist.githubusercontent.com/singboxxx/3ea08c24e0c97e6c792b1177c05402df/raw/d7cf3d6d0d55bb50d340f1e2f95f00b24433e5c6/0003.json",
-    name: forceLtrName("𝟶𝟶𝟶𝟹 ➔ @sɪɴɢʙᴏxxx"),
-    hiddifyName: "0003///@SINGBOXXX"
-  },
-  {
-    sbId: "sb-4",
-    krId: "kr-4",
-    hdId: "hd-4",
-    url: "https://gist.githubusercontent.com/singboxxx/191a037c6dd4b8cf6d4180a0132f2e89/raw/a2b78eff78500bbdb9849aa55c1fdfc44a539837/0004.json",
-    name: forceLtrName("𝟶𝟶𝟶𝟺 ➔ @sɪɴɢʙᴏxxx"),
-    hiddifyName: "0004///@SINGBOXXX"
-  },
-  {
-    sbId: "sb-5",
-    krId: "kr-5",
-    hdId: "hd-5",
-    url: "https://gist.githubusercontent.com/singboxxx/83758a677ef403b067e190eb2106b703/raw/78914f52268f15486cb27aad43e41d87ceb98758/0005.json",
-    name: forceLtrName("𝟶𝟶𝟶𝟻 ➔ @sɪɴɢʙᴏxxx"),
-    hiddifyName: "0005///@SINGBOXXX"
-  },
-  {
-    sbId: "sb-6",
-    krId: "kr-6",
-    hdId: "hd-6",
-    url: "https://gist.githubusercontent.com/singboxxx/94b21c517ba22df9efefb24e39ac1aff/raw/54c7ef20ae39c6323691ec4ce19e2313415fc5f9/0006.json",
-    name: forceLtrName("𝟶𝟶𝟶𝟼 ➔ @sɪɴɢʙᴏxxx"),
-    hiddifyName: "0006///@SINGBOXXX"
-  }
-];
-
-profiles.forEach(item => {
-  const encodedUrl = encodeURIComponent(item.url);
-  const encodedName = encodeURIComponent(item.name);
-
-  const sbEl = document.getElementById(item.sbId);
-  if (sbEl) {
-    sbEl.href = "sing-box://import-remote-profile?url=" + encodedUrl + "#" + encodedName;
-  }
-
-  const krEl = document.getElementById(item.krId);
-  if (krEl) {
-    krEl.href = "karing://install-config?url=" + encodedUrl + "&name=" + encodedName;
-  }
-
-  const hdEl = document.getElementById(item.hdId);
-  if (hdEl) {
-    hdEl.href = "hiddify://import/" + item.url + "#" + item.hiddifyName;
-  }
-});
-</script>
 </body>
 </html>
