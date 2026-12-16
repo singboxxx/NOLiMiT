@@ -1,0 +1,390 @@
+# ==========================================
+# Clash Meta / Mihomo Config
+# ==========================================
+
+port: 0
+socks-port: 0
+redir-port: 0
+tproxy-port: 0
+mixed-port: 7890
+allow-lan: false
+bind-address: "*"
+mode: "rule"
+log-level: "warning"
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+find-process-mode: "always"
+global-client-fingerprint: "chrome"
+global-ua: "FlClash/v0.9.6 clash-verge Platform/android"
+keep-alive-interval: 30
+
+# ------------------------------------------
+# TUN Configuration
+# ------------------------------------------
+tun:
+  enable: true
+  stack: "mixed"
+  dns-hijack:
+    - "any:53"
+  auto-route: true
+  auto-detect-interface: true
+
+# ------------------------------------------
+# Optimized DNS Configuration
+# ------------------------------------------
+dns:
+  enable: true
+  prefer-h3: false
+  ipv6: false
+  use-hosts: true
+  use-system-hosts: true
+  respect-rules: true
+  enhanced-mode: "fake-ip"
+  fake-ip-range: "198.18.0.1/16"
+  fake-ip-filter:
+    - "*.lan"
+    - "*.local"
+    - "*.ir"
+    - "stun.*.*.*"
+    - "stun.*.*"
+    - "time.*.com"
+    - "time.*.gov"
+    - "pool.ntp.org"
+    - "*.ntp.org"
+  default-nameserver:
+    - "1.1.1.1"
+    - "8.8.8.8"
+  proxy-server-nameserver:
+    - "1.1.1.1"
+    - "8.8.8.8"
+    - "https://1.1.1.1/dns-query"
+  nameserver:
+    - "https://1.1.1.1/dns-query"
+    - "https://8.8.8.8/dns-query"
+    - "tcp://1.1.1.1"
+    - "tcp://8.8.8.8"
+  direct-nameserver:
+    - "10.202.10.202"
+    - "10.202.10.102"
+    - "78.157.42.100"
+
+# ------------------------------------------
+# Proxies (20 Servers)
+# ------------------------------------------
+proxies:
+  - name: "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ¹"
+    type: hysteria2
+    server: "146.103.102.187"
+    port: 443
+    password: "9acefc01-f649-42f8-a09e-9d62414f140b"
+    sni: docs.blog-forme.ru
+  - name: "🇩🇪 @sɪɴɢʙᴏxxx🔸ᴅᴇ¹"
+    type: vmess
+    server: "82.153.62.71"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇩🇪 @sɪɴɢʙᴏxxx🔸ᴅᴇ²"
+    type: vmess
+    server: "82.153.62.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇩🇪 @sɪɴɢʙᴏxxx🔸ᴅᴇ³"
+    type: vmess
+    server: "82.153.62.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇵🇱 @sɪɴɢʙᴏxxx🔸ᴘʟ¹"
+    type: vless
+    server: "45.198.0.190"
+    port: 8443
+    uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.nvidia.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs
+      short-id: cd
+  - name: "🇸🇪 @sɪɴɢʙᴏxxx🔸sᴇ¹"
+    type: vmess
+    server: "62.93.166.184"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇸🇪 @sɪɴɢʙᴏxxx🔸sᴇ²"
+    type: vmess
+    server: "62.93.166.184"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs¹"
+    type: vmess
+    server: "67.220.95.49"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs²"
+    type: vmess
+    server: "162.251.60.97"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs³"
+    type: vmess
+    server: "38.107.226.5"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs⁴"
+    type: vmess
+    server: "38.128.66.249"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs⁵"
+    type: vmess
+    server: "216.106.182.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇬🇧 @sɪɴɢʙᴏxxx🔸ɢʙ¹"
+    type: vmess
+    server: "83.245.45.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇬🇧 @sɪɴɢʙᴏxxx🔸ɢʙ²"
+    type: vmess
+    server: "142.202.51.42"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇧🇷 @sɪɴɢʙᴏxxx🔸ʙʀ¹"
+    type: vmess
+    server: "103.88.232.55"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ²"
+    type: vmess
+    server: "95.155.131.114"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    client-fingerprint: chrome
+  - name: "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ³"
+    type: vless
+    server: "84.75.64.154"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    udp: true
+    tls: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: "3c32e1d148f1b29c"
+  - name: "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ⁴"
+    type: ss
+    server: "82.38.31.215"
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ⁵"
+    type: ss
+    server: "82.38.31.165"
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "🇫🇷 @sɪɴɢʙᴏxxx🔸ғʀ¹"
+    type: ss
+    server: "51.77.144.182"
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: mfhq1kdsuyy55inq
+    udp: true
+
+# ------------------------------------------
+# Proxy Groups
+# ------------------------------------------
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - "Auto Select"
+      - "Manual Select"
+      - "DIRECT"
+
+  - name: "Auto Select"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ¹"
+      - "🇩🇪 @sɪɴɢʙᴏxxx🔸ᴅᴇ¹"
+      - "🇩🇪 @sɪɴɢʙᴏxxx🔸ᴅᴇ²"
+      - "🇩🇪 @sɪɴɢʙᴏxxx🔸ᴅᴇ³"
+      - "🇵🇱 @sɪɴɢʙᴏxxx🔸ᴘʟ¹"
+      - "🇸🇪 @sɪɴɢʙᴏxxx🔸sᴇ¹"
+      - "🇸🇪 @sɪɴɢʙᴏxxx🔸sᴇ²"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs¹"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs²"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs³"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs⁴"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs⁵"
+      - "🇬🇧 @sɪɴɢʙᴏxxx🔸ɢʙ¹"
+      - "🇬🇧 @sɪɴɢʙᴏxxx🔸ɢʙ²"
+      - "🇧🇷 @sɪɴɢʙᴏxxx🔸ʙʀ¹"
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ²"
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ³"
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ⁴"
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ⁵"
+      - "🇫🇷 @sɪɴɢʙᴏxxx🔸ғʀ¹"
+
+  - name: "Manual Select"
+    type: select
+    proxies:
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ¹"
+      - "🇩🇪 @sɪɴɢʙᴏxxx🔸ᴅᴇ¹"
+      - "🇩🇪 @sɪɴɢʙᴏxxx🔸ᴅᴇ²"
+      - "🇩🇪 @sɪɴɢʙᴏxxx🔸ᴅᴇ³"
+      - "🇵🇱 @sɪɴɢʙᴏxxx🔸ᴘʟ¹"
+      - "🇸🇪 @sɪɴɢʙᴏxxx🔸sᴇ¹"
+      - "🇸🇪 @sɪɴɢʙᴏxxx🔸sᴇ²"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs¹"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs²"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs³"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs⁴"
+      - "🇺🇸 @sɪɴɢʙᴏxxx🔸ᴜs⁵"
+      - "🇬🇧 @sɪɴɢʙᴏxxx🔸ɢʙ¹"
+      - "🇬🇧 @sɪɴɢʙᴏxxx🔸ɢʙ²"
+      - "🇧🇷 @sɪɴɢʙᴏxxx🔸ʙʀ¹"
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ²"
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ³"
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ⁴"
+      - "🇳🇱 @sɪɴɢʙᴏxxx🔸ɴʟ⁵"
+      - "🇫🇷 @sɪɴɢʙᴏxxx🔸ғʀ¹"
+
+  - name: "Iran Traffic"
+    type: select
+    proxies:
+      - "DIRECT"
+      - "PROXY"
+
+  - name: "Ad Block"
+    type: select
+    proxies:
+      - "REJECT"
+      - "DIRECT"
+
+# ------------------------------------------
+# Rule Providers
+# ------------------------------------------
+rule-providers:
+  iran_domains:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt"
+    path: "./rulesets/iran_domains.yaml"
+    interval: 86400
+  iran_ip:
+    type: http
+    behavior: ipcidr
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt"
+    path: "./rulesets/iran_ip.yaml"
+    interval: 86400
+  goolag_ads:
+    type: http
+    behavior: domain
+    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt"
+    path: "./rulesets/reject.yaml"
+    interval: 86400
+
+# ------------------------------------------
+# Routing Rules
+# ------------------------------------------
+rules:
+  - "GEOIP,private,DIRECT,no-resolve"
+  - "RULE-SET,goolag_ads,Ad Block"
+  - "GEOSITE,category-ir,Iran Traffic"
+  - "GEOIP,IR,Iran Traffic"
+  - "RULE-SET,iran_domains,Iran Traffic"
+  - "RULE-SET,iran_ip,Iran Traffic"
+  - "MATCH,PROXY"
